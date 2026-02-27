@@ -1,0 +1,10 @@
+{
+    "name": "food-delivery",
+    "version": "1.0.0",
+    "description": "FoodRush - Full Stack Food Delivery App",
+    "scripts": {
+        "start": "node backend/server.js",
+        "dev": "node backend/server.js",
+        "rebuild": "cd frontend && NODE_OPTIONS='--max-old-space-size=384' npx vite build && cd .. && echo '✅ Frontend rebuilt! Restart the server to see changes.'"
+    }
+}
